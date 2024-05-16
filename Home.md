@@ -1,6 +1,6 @@
 Welcome to the StayHuBnb wiki!
 
 * [MVP list](mvp-list)
-* [Schema](schema)
-* [Routes](routes)
-* [MVP list](mvp-list)
+* [Database schema](databse-schema)
+* [Frontend Routes and Components](frontend-routes-and-components)
+* [Sample state](sample-state)
