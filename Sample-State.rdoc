@@ -25,7 +25,7 @@
       "25": {
         "id": 25,
         "username": "host_two",
-        "imgUrl": "https://example.com/user25.jpg"
+        "imgUrl": "http:sample.com"
       }
     },
     "reservations": {
