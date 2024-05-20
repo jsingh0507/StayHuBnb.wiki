@@ -34,4 +34,3 @@
 
 ### /search
 - **Component**: SearchResults
-  - **Query String**: Search query included in URL
