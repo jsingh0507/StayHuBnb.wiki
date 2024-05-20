@@ -13,7 +13,6 @@
 
 ### /listings
 - **Component**: ListingsIndex
-  - **Subcomponents**: ListingIndexItem
 
 ### /listings/new
 - **Component**: ListingForm
@@ -26,11 +25,9 @@
 
 ### /users/:userId
 - **Component**: ProfileComponent
-  - **Subcomponents**: ListingsIndex, ReservationsIndex
 
 ### /reservations
 - **Component**: ReservationsIndex
-  - **Subcomponents**: ReservationIndexItem
 
 ### /reservations/:reservationId
 - **Component**: ReservationShow
