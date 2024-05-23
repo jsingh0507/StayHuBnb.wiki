@@ -4,13 +4,13 @@
 
 | column name     | data type | details                        |
 |-----------------|-----------|--------------------------------|
-| id              | bigint    | not null, primary key          |
-| username        | string    | not null, indexed, unique      |
-| email           | string    | not null, indexed, unique      |
-| password_digest | string    | not null                       |
-| session_token   | string    | not null, indexed, unique      |
-| created_at      | datetime  | not null                       |
-| updated_at      | datetime  | not null                       |
+| `id`              | bigint    | not null, primary key          |
+| `username`        | string    | not null, indexed, unique      |
+| `email`           | string    | not null, indexed, unique      |
+| `password_digest` | string    | not null                       |
+| `session_token`   | string    | not null, indexed, unique      |
+| `created_at`      | datetime  | not null                       |
+| `updated_at`      | datetime  | not null                       |
 
 - index on `username, unique: true`
 - index on `email, unique: true`
@@ -23,13 +23,13 @@
 
 | column name   | data type | details                        |
 |---------------|-----------|--------------------------------|
-| id            | bigint    | not null, primary key          |
-| title         | string    | not null                       |
-| description   | text      | not null                       |
-| price         | decimal   | not null                       |
-| host_id       | bigint    | not null, indexed, foreign key |
-| created_at    | datetime  | not null                       |
-| updated_at    | datetime  | not null                       |
+| `id`            | bigint    | not null, primary key          |
+| `title`         | string    | not null                       |
+| `description`   | text      | not null                       |
+| `price`         | decimal   | not null                       |
+| `host_id`       | bigint    | not null, indexed, foreign key |
+| `created_at`    | datetime  | not null                       |
+| `updated_at`    | datetime  | not null                       |
 
 - `host_id` references `users`
 - index on `host_id`
@@ -41,13 +41,13 @@
 
 | column name   | data type | details                        |
 |---------------|-----------|--------------------------------|
-| id            | bigint    | not null, primary key          |
-| user_id       | bigint    | not null, indexed, foreign key |
-| listing_id    | bigint    | not null, indexed, foreign key |
-| start_date    | date      | not null                       |
-| end_date      | date      | not null                       |
-| created_at    | datetime  | not null                       |
-| updated_at    | datetime  | not null                       |
+| `id`            | bigint    | not null, primary key          |
+| `user_id`       | bigint    | not null, indexed, foreign key |
+| `listing_id`    | bigint    | not null, indexed, foreign key |
+| `start_date`    | date      | not null                       |
+| `end_date`      | date      | not null                       |
+| `created_at`    | datetime  | not null                       |
+| `updated_at`    | datetime  | not null                       |
 
 - `user_id` references `users`
 - `listing_id` references `listings`
@@ -61,13 +61,13 @@
 
 | column name   | data type | details                        |
 |---------------|-----------|--------------------------------|
-| id            | bigint    | not null, primary key          |
-| user_id       | bigint    | not null, indexed, foreign key |
-| listing_id    | bigint    | not null, indexed, foreign key |
-| rating        | integer   | not null                       |
-| comment       | text      |                                |
-| created_at    | datetime  | not null                       |
-| updated_at    | datetime  | not null                       |
+| `id`            | bigint    | not null, primary key          |
+| `user_id`       | bigint    | not null, indexed, foreign key |
+| `listing_id`    | bigint    | not null, indexed, foreign key |
+| `rating`        | integer   | not null                       |
+| `comment`       | text      |                                |
+| `created_at`    | datetime  | not null                       |
+| `updated_at`    | datetime  | not null                       |
 
 - `user_id` references `users`
 - `listing_id` references `listings`
