@@ -1,10 +1,12 @@
 Welcome to the StayHuBnb wiki!
 
-***
+# StayHuBnb Design Documents
 
 
-* [MVP list](mvp-list)
-* [Database schema](database-schema)
+
+* [Feature List](feature-list)
+* [Schema](schema)
+* [Sample state](sample-state)
 * [Frontend Routes and Components](frontend-routes-and-components)
 * [Backend routes](backend-routes)
-* [Sample state](sample-state)
+
