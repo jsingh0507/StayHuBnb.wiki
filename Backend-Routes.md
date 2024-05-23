@@ -1,12 +1,14 @@
-## Backend Routes
+# Backend Routes
+
+## HTML
+* `GET /` - `StaticPagesController#FrontendIndex`
+
+## API Endpoints 
 
 ### Users
 
-- **GET /api/users**: Returns a list of users
-- **GET /api/users/:id**: Returns a specific user
-- **POST /api/users**: Creates a new user
-- **PATCH /api/users/:id**: Updates an existing user
-- **DELETE /api/users/:id**: Deletes a user
+- GET /api/users/:id: Returns a specific user
+- POST /api/users: Creates a new user
 
 ### Sessions
 
