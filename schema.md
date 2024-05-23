@@ -1,6 +1,6 @@
 # Postgres Database Schema
 
-`## users`
+## `users`
 
 | column name     | data type | details                        |
 |-----------------|-----------|--------------------------------|
@@ -12,14 +12,14 @@
 | created_at      | datetime  | not null                       |
 | updated_at      | datetime  | not null                       |
 
-- index on username, unique: true
-- index on email, unique: true
-- index on session_token, unique: true
-- has_many :listings
-- has_many :reservations
-- has_many :reviews
+- index on `username, unique: true`
+- index on `email, unique: true`
+- index on `session_token, unique: true`
+- `has_many :listings`
+- `has_many :reservations`
+- `has_many :reviews`
 
-## listings
+## `listings`
 
 | column name   | data type | details                        |
 |---------------|-----------|--------------------------------|
@@ -31,13 +31,13 @@
 | created_at    | datetime  | not null                       |
 | updated_at    | datetime  | not null                       |
 
-- host_id references users
-- index on host_id
-- belongs_to :host
-- has_many :reservations
-- has_many :reviews
+- `host_id` references `users`
+- index on `host_id`
+- `belongs_to :host`
+- `has_many :reservations`
+- `has_many :reviews`
 
-## reservations
+## `reservations`
 
 | column name   | data type | details                        |
 |---------------|-----------|--------------------------------|
@@ -49,15 +49,15 @@
 | created_at    | datetime  | not null                       |
 | updated_at    | datetime  | not null                       |
 
-- user_id references users
-- listing_id references listings
-- index on user_id
-- index on listing_id
-- index on [:user_id, :listing_id], unique: true
-- belongs_to :user
-- belongs_to :listing
+- `user_id` references `users`
+- `listing_id` references `listings`
+- index on `user_id`
+- index on `listing_id`
+- index on `[:user_id, :listing_id], unique: true`
+- `belongs_to :user`
+- `belongs_to :listing`
 
-## reviews
+## `reviews`
 
 | column name   | data type | details                        |
 |---------------|-----------|--------------------------------|
@@ -69,9 +69,9 @@
 | created_at    | datetime  | not null                       |
 | updated_at    | datetime  | not null                       |
 
-- user_id references users
-- listing_id references listings
-- index on user_id
-- index on listing_id
-- belongs_to :user
-- belongs_to :listing
+- `user_id` references `users`
+- `listing_id` references `listings`
+- index on `user_id`
+- index on `listing_id`
+- `belongs_to :user`
+- `belongs_to :listing`
