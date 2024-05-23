@@ -27,6 +27,14 @@
 | `title`         | string    | not null                       |
 | `description`   | text      | not null                       |
 | `price`         | decimal   | not null                       |
+| `wifi`          | boolean   | default: false                 |
+| `pet_friendly`  | boolean   | default: false                 |
+| `air_conditioning`| boolean | default: false                 |
+| `heating`       | boolean   | default: false                 |
+| `amenities`     | text      |                                |
+| `latitude`      | decimal   |                                |
+| `longitude`     | decimal   |                                |
+| `address`       | string    |                                |
 | `host_id`       | bigint    | not null, indexed, foreign key |
 | `created_at`    | datetime  | not null                       |
 | `updated_at`    | datetime  | not null                       |
@@ -73,5 +81,6 @@
 - `listing_id` references `listings`
 - index on `user_id`
 - index on `listing_id`
+- index on `[:user_id, :listing_id], unique: true`
 - `belongs_to :user`
 - `belongs_to :listing`
